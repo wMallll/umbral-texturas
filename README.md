@@ -4,9 +4,9 @@ Texturas que descarga el server de Minecraft Umbral. Cada `.zip` lleva como nomb
 
 ## Créditos
 
-Los iconos y modelos de los **objetos comunes** son de **Faithless**, hecho por **StitchSprites**. A esos no se les cambió ningún dibujo: solo se separó la parte de objetos y se ajustaron unas pocas definiciones para la versión 26.3.
+Los bloques, mobs, interfaz, sonidos, iconos y modelos de los **objetos comunes** son de **Faithless**, hecho por **StitchSprites**. Algunos se recortaron, se renombraron o se acomodaron para que funcionen en la versión 26.3 sin mods.
 
-Los 55 que Faithless todavía no tiene (lanzas, almohadones, álamo, azufre y otros) se armaron para este server sobre la base de sus formas y paletas. No son dibujos de StitchSprites ni tienen su aprobación.
+Los objetos y bloques que Faithless todavía no tiene (lanzas, almohadones, álamo, azufre, cinabrio, carteles y otros) se armaron para este server sobre la base de sus formas y paletas. No son de StitchSprites ni tienen su aprobación.
 
 - Descarga oficial: https://modrinth.com/resourcepack/faithless
 - También en: https://www.curseforge.com/minecraft/texture-packs/faithless
