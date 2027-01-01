@@ -15,3 +15,5 @@ Los objetos y bloques que Faithless todavía no tiene (lanzas, almohadones, ála
 El inventario, los cofres, los hornos, las mesas y las demás pantallas son de **Immersive Interfaces**, hecho por **Shrimpsnail**, usadas con su permiso y adaptadas para que funcionen sin shaders. Las pantallas de misiones se armaron para este server en ese estilo, también con su permiso.
 
 - Página oficial: https://modrinth.com/resourcepack/shrimps-immersive-interfaces
+
+La barra de objetos, sus adornos, los corazones, la comida y la barra de nivel son de [PERFECTION](https://www.curseforge.com/minecraft/modpacks/mc-perfection), de Shyoshi, usados con su permiso.
