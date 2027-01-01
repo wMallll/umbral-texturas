@@ -28,8 +28,13 @@ Modelos, texturas, animaciones y sonidos convertidos a modelos de objeto para qu
 |---|---|---|---|
 | El Lich, el Guantelete, la Flor del Vacío | [Bosses of Mass Destruction](https://github.com/CERBON-MODS/Bosses-of-Mass-Destruction-FORGE) | Barribob (original) y CerbonXD (Forge) | GNU LGPL |
 | El Lich de las Tumbas | The Graveyard | Lion | CC0 |
-| Umvuthi | Mowzie's Mobs | BobMowzie y equipo | Con permiso |
+| Umvuthi, Ferrous, Frostmaw | Mowzie's Mobs | BobMowzie y equipo | Con permiso |
 | El Rey Muerto, el sacerdote | Iron's Spells 'n Spellbooks | Iron431 | Con permiso |
 | El Señor Calabaza, el Caballero Calabaza, el Misionero, la Madre de las Arañas, el Roba Vidas | Born in Chaos | Mongoose_artist | Con permiso |
 | El Ent, el Rey Ermitaño, la Momia, la Víbora Marina, el Caimán, el Fénix | Luminous Beasts | RipleysMods | Con permiso |
 | Los Gnumus | Gnumus Settlement | Mongoose_artist | Con permiso |
+| Ignis, Maledictus, el Leviatán, el Guardián del End, The Harbinger, la Monstruosidad de Netherita, el Remanente Antiguo | L_Ender's Cataclysm | L_Ender y equipo | Con permiso |
+| El Gólem Helado, el Coloso, el Come Lava, el Mímico, el Esqueletosaurio, el Fungussus, Endersent | Legendary Monsters | Miauczel | MIT |
+| El Guardián Sin Nombre | EEEAB's Mobs | EEEAB | GNU LGPL 3.0 |
+| Ah Puch | Call of Yucatán | Furti_Two y Sweetygamer | Con permiso |
+| La Capitana Cornelia | Aquamirae | Obscuria y Pluvia | Con permiso |
