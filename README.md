@@ -38,3 +38,7 @@ Modelos, texturas, animaciones y sonidos convertidos a modelos de objeto para qu
 | El Guardián Sin Nombre | EEEAB's Mobs | EEEAB | GNU LGPL 3.0 |
 | Ah Puch | Call of Yucatán | Furti_Two y Sweetygamer | Con permiso |
 | La Capitana Cornelia | Aquamirae | Obscuria y Pluvia | Con permiso |
+
+## Lugares
+
+Los edificios donde viven los jefes y las texturas de sus bloques son de los mismos mods de la tabla de arriba, con el mismo uso. Se ven sobre bloques comunes, sin instalar nada.
