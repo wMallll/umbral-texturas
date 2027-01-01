@@ -19,3 +19,5 @@ El inventario, los cofres, los hornos, las mesas y las demás pantallas son de *
 La barra de objetos, sus adornos, los corazones, la comida y la barra de nivel son de [PERFECTION](https://www.curseforge.com/minecraft/modpacks/mc-perfection), de Shyoshi, usados con su permiso.
 
 La letra es [qrafty's Capitalized Font](https://modrinth.com/resourcepack/qraftys-capitalized-font), de qrafty, usada con su permiso.
+
+El **Lich** (modelo, textura, animaciones y sonidos), su cometa, su proyectil, la estrella de almas y el ánima antigua son de [Bosses of Mass Destruction](https://github.com/CERBON-MODS/Bosses-of-Mass-Destruction-FORGE), de Barribob (original) y CerbonXD (versión para Forge), con licencia GNU LGPL. Se convirtieron a modelos de objeto para que se vean sin instalar mods.
