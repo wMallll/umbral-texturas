@@ -82,4 +82,10 @@ El lugar de cada herramienta en el cuerpo sigue la configuración de [YDM's Weap
 
 ## Mochilas, piedras de viaje y encargos
 
-Dibujos y código propios. Los precios y pedidos de los encargos siguen los de [Bountiful](https://modrinth.com/mod/bountiful) (ejektaflex, GNU GPL 3.0). Las medidas de las mochilas y las piedras se inspiran en [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) (P3pp3rF1y) y [Waystones](https://modrinth.com/mod/waystones) (BlayTheNinth); no se usa ninguno de sus archivos.
+| Qué | Mod | Autor | Uso |
+|---|---|---|---|
+| Mochilas y sus mejoras | [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | P3pp3rF1y, Ridanisaurus | Con permiso |
+| Piedras de viaje, piedra de bolsillo y pergaminos | [Waystones](https://modrinth.com/mod/waystones) | BlayTheNinth | Con permiso |
+| Tablero, papeles y decretos; precios y pedidos | [Bountiful](https://modrinth.com/mod/bountiful) | ejektaflex | GNU GPL 3.0 |
+
+El código es propio.
