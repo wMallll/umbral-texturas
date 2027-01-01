@@ -20,4 +20,16 @@ La barra de objetos, sus adornos, los corazones, la comida y la barra de nivel s
 
 La letra es [qrafty's Capitalized Font](https://modrinth.com/resourcepack/qraftys-capitalized-font), de qrafty, usada con su permiso.
 
-El **Lich** (modelo, textura, animaciones y sonidos), su cometa, su proyectil, la estrella de almas y el ánima antigua son de [Bosses of Mass Destruction](https://github.com/CERBON-MODS/Bosses-of-Mass-Destruction-FORGE), de Barribob (original) y CerbonXD (versión para Forge), con licencia GNU LGPL. Se convirtieron a modelos de objeto para que se vean sin instalar mods.
+## Criaturas
+
+Modelos, texturas, animaciones y sonidos convertidos a modelos de objeto para que se vean sin instalar mods.
+
+| Criaturas | Mod | Autor | Uso |
+|---|---|---|---|
+| El Lich, el Guantelete, la Flor del Vacío | [Bosses of Mass Destruction](https://github.com/CERBON-MODS/Bosses-of-Mass-Destruction-FORGE) | Barribob (original) y CerbonXD (Forge) | GNU LGPL |
+| El Lich de las Tumbas | The Graveyard | Lion | CC0 |
+| Umvuthi | Mowzie's Mobs | BobMowzie y equipo | Con permiso |
+| El Rey Muerto, el sacerdote | Iron's Spells 'n Spellbooks | Iron431 | Con permiso |
+| El Señor Calabaza, el Caballero Calabaza, el Misionero, la Madre de las Arañas, el Roba Vidas | Born in Chaos | Mongoose_artist | Con permiso |
+| El Ent, el Rey Ermitaño, la Momia, la Víbora Marina, el Caimán, el Fénix | Luminous Beasts | RipleysMods | Con permiso |
+| Los Gnumus | Gnumus Settlement | Mongoose_artist | Con permiso |
