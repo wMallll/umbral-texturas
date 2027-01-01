@@ -65,7 +65,6 @@ Los del ambiente se cortaron en tramos para que se enganchen sin mods. Las pisad
 
 Las barras de cada jefe son las de su propio mod (Mowzie's Mobs, L_Ender's Cataclysm, Aquamirae, Legendary Monsters y Bosses of Mass Destruction), con el mismo uso que figura arriba.
 
-El eco de las cuevas se calculó con los valores de [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) (henkelmax, Sonic Ether) sobre las pisadas de Presence Footsteps.
 
 ## Biomas
 
@@ -76,3 +75,7 @@ El eco de las cuevas se calculó con los valores de [Sound Physics Remastered](h
 | Plantas, troncos, hojas y suelos | [Regions Unexplored](https://modrinth.com/mod/regions-unexplored) | UHQ_GAMES | Con permiso |
 
 El reparto de zonas sigue la idea de [TerraBlender](https://modrinth.com/mod/terrablender) (Adubbz, GNU LGPL 3.0).
+
+## Lo que se lleva colgado
+
+El lugar de cada herramienta en el cuerpo sigue la configuración de [YDM's Weapon Master](https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master) (YourDailyModder). El código y el dibujo del carcaj son propios.
