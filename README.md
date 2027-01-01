@@ -17,3 +17,5 @@ El inventario, los cofres, los hornos, las mesas y las demás pantallas son de *
 - Página oficial: https://modrinth.com/resourcepack/shrimps-immersive-interfaces
 
 La barra de objetos, sus adornos, los corazones, la comida y la barra de nivel son de [PERFECTION](https://www.curseforge.com/minecraft/modpacks/mc-perfection), de Shyoshi, usados con su permiso.
+
+La letra es [qrafty's Capitalized Font](https://modrinth.com/resourcepack/qraftys-capitalized-font), de qrafty, usada con su permiso.
