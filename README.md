@@ -64,3 +64,15 @@ Los del ambiente se cortaron en tramos para que se enganchen sin mods. Las pisad
 ## Barras de vida
 
 Las barras de cada jefe son las de su propio mod (Mowzie's Mobs, L_Ender's Cataclysm, Aquamirae, Legendary Monsters y Bosses of Mass Destruction), con el mismo uso que figura arriba.
+
+El eco de las cuevas se calculó con los valores de [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) (henkelmax, Sonic Ether) sobre las pisadas de Presence Footsteps.
+
+## Biomas
+
+| Qué | Mod | Autor | Uso |
+|---|---|---|---|
+| Plantas, troncos, hojas y suelos | [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty) | Forstride, Adubbz | Con permiso |
+| Plantas, troncos, hojas y suelos | [Oh The Biomes We've Gone](https://modrinth.com/mod/oh-the-biomes-weve-gone) | JT122406, AOCAWOL, YaBoiChips, Corgi Taco | Con permiso |
+| Plantas, troncos, hojas y suelos | [Regions Unexplored](https://modrinth.com/mod/regions-unexplored) | UHQ_GAMES | Con permiso |
+
+El reparto de zonas sigue la idea de [TerraBlender](https://modrinth.com/mod/terrablender) (Adubbz, GNU LGPL 3.0).
