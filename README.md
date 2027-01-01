@@ -39,8 +39,17 @@ Modelos, texturas, animaciones y sonidos convertidos a modelos de objeto para qu
 | Ah Puch | Call of Yucatán | Furti_Two y Sweetygamer | Con permiso |
 | La Capitana Cornelia | Aquamirae | Obscuria y Pluvia | Con permiso |
 
-Los guardias de cada lugar (draugr, koboleton, deepling, inmortales, llamahuesos y los demás), sus armas y sus sonidos son de esos mismos mods.
+Todas las demás criaturas de esos mods (guardias, jefes, animales y variantes), sus armas y sus sonidos son de sus mismos autores, con el mismo uso. De Mowzie's Mobs también el Escultor, la Naga y los Umvuthana; de Aquamirae, la Madre del Laberinto.
 
 ## Lugares
 
 Los edificios donde viven los jefes, las texturas de sus bloques y los objetos que sueltan son de los mismos mods de la tabla de arriba, con el mismo uso. Se ven sobre bloques comunes, sin instalar nada.
+
+## Sonidos del mundo
+
+| Qué | Mod | Autor | Uso |
+|---|---|---|---|
+| Ambiente: pájaros, grillos, viento, mar, lluvia, cuevas | [AmbientSounds](https://modrinth.com/mod/ambientsounds) | CreativeMD | GNU LGPL 3.0 y con permiso |
+| Pisadas según el suelo | [Presence Footsteps](https://modrinth.com/mod/presence-footsteps) | Hurricaaane, Sollace y equipo | MIT y con permiso |
+
+Los del ambiente se cortaron en tramos para que se enganchen sin mods. Las pisadas que mezclan dos suelos ya vienen mezcladas.
