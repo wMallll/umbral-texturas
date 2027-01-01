@@ -45,6 +45,13 @@ Todas las demás criaturas de esos mods (guardias, jefes, animales y variantes),
 
 Los edificios donde viven los jefes, las texturas de sus bloques y los objetos que sueltan son de los mismos mods de la tabla de arriba, con el mismo uso. Se ven sobre bloques comunes, sin instalar nada.
 
+## Los ojos y el End
+
+| Qué | Proyecto | Autor | Uso |
+|---|---|---|---|
+| Los 16 ojos, el marco y los logros | [End Remastered](https://modrinth.com/mod/endremastered) | teamremastered | GNU LGPL 3.0 |
+| Generación del End | [Stellarity](https://modrinth.com/datapack/stellarity) | kohara y equipo | Se descarga de su página oficial; acá no se guarda ninguno de sus archivos |
+
 ## Sonidos del mundo
 
 | Qué | Mod | Autor | Uso |
