@@ -41,4 +41,4 @@ Modelos, texturas, animaciones y sonidos convertidos a modelos de objeto para qu
 
 ## Lugares
 
-Los edificios donde viven los jefes y las texturas de sus bloques son de los mismos mods de la tabla de arriba, con el mismo uso. Se ven sobre bloques comunes, sin instalar nada.
+Los edificios donde viven los jefes, las texturas de sus bloques y los objetos que sueltan son de los mismos mods de la tabla de arriba, con el mismo uso. Se ven sobre bloques comunes, sin instalar nada.
