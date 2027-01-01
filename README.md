@@ -60,3 +60,7 @@ Los edificios donde viven los jefes, las texturas de sus bloques y los objetos q
 | Pisadas según el suelo | [Presence Footsteps](https://modrinth.com/mod/presence-footsteps) | Hurricaaane, Sollace y equipo | MIT y con permiso |
 
 Los del ambiente se cortaron en tramos para que se enganchen sin mods. Las pisadas que mezclan dos suelos ya vienen mezcladas.
+
+## Barras de vida
+
+Las barras de cada jefe son las de su propio mod (Mowzie's Mobs, L_Ender's Cataclysm, Aquamirae, Legendary Monsters y Bosses of Mass Destruction), con el mismo uso que figura arriba.
