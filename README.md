@@ -39,6 +39,8 @@ Modelos, texturas, animaciones y sonidos convertidos a modelos de objeto para qu
 | Ah Puch | Call of Yucatán | Furti_Two y Sweetygamer | Con permiso |
 | La Capitana Cornelia | Aquamirae | Obscuria y Pluvia | Con permiso |
 
+Los guardias de cada lugar (draugr, koboleton, deepling, inmortales, llamahuesos y los demás), sus armas y sus sonidos son de esos mismos mods.
+
 ## Lugares
 
 Los edificios donde viven los jefes, las texturas de sus bloques y los objetos que sueltan son de los mismos mods de la tabla de arriba, con el mismo uso. Se ven sobre bloques comunes, sin instalar nada.
