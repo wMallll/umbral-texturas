@@ -89,3 +89,25 @@ El lugar de cada herramienta en el cuerpo sigue la configuración de [YDM's Weap
 | Tablero, papeles y decretos; precios y pedidos | [Bountiful](https://modrinth.com/mod/bountiful) | ejektaflex | GNU GPL 3.0 |
 
 El código es propio.
+
+## Música
+
+Los temas suenan en el server como en cada mod. El código es propio.
+
+| Qué | De dónde | Autor | Uso |
+|---|---|---|---|
+| Ferrous, Frostmaw, Umvuthi, Escultor | Mowzie's Mobs | BobMowzie; música de Rotch Gwylt | Con permiso |
+| Monstruosidad, Guardián de Ender, Ignis, Harbinger, Leviatán, Remanente, Maledictus, Scylla | L_Ender's Cataclysm | L_Ender | Con permiso |
+| Guardián sin nombre, Inmortal | EEEAB's Mobs | EEEAB | LGPL 3.0 |
+| Lich | The Graveyard | finallion | CC0 |
+| Gólem de nube | Legendary Monsters | su autor | MIT |
+| Rey Muerto | Iron's Spells 'n Spellbooks | Iron431 | Con permiso |
+| Cornelia y laberinto de hielo | Aquamirae | Obscuria | Con permiso |
+| Wither y dragón | [Boss Music Mod](https://modrinth.com/mod/AE4o3Hmb) | TheExiledFellow; temas de 84tangelo y solunary | MIT |
+| Raids | IllagerRaidMusic | su autor | MIT |
+| Biomas | Biomes O' Plenty, Oh The Biomes We've Gone | sus autores | Con permiso |
+| Sonidos de interfaz | ExtraSoundsNext | Arbor, stashymane | MIT |
+
+No están copiados acá y cada jugador los baja de su página oficial: [PERFECTION SOUNDTRACK](https://www.curseforge.com/minecraft/texture-packs/perfection-soundtrack) (Aaron J Patrick y Distoupia) y [Alternative Rain Sounds](https://modrinth.com/resourcepack/alternative-rain-sounds) (paoleks).
+
+`juntar.py` arma los paquetes grandes con las partes chicas que indica `grupos.txt`.
