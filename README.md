@@ -52,6 +52,13 @@ Los edificios donde viven los jefes, las texturas de sus bloques y los objetos q
 | Los 16 ojos, el marco y los logros | [End Remastered](https://modrinth.com/mod/endremastered) | teamremastered | GNU LGPL 3.0 |
 | Generación del End | [Stellarity](https://modrinth.com/datapack/stellarity) | kohara y equipo | Se descarga de su página oficial; acá no se guarda ninguno de sus archivos |
 
+## Cocina, huerta y pesca
+
+| Qué | Mod | Autor | Uso |
+|---|---|---|---|
+| Comidas, cultivos, olla, sartén, tabla, parrilla, alacenas y sus sonidos | [Farmer's Delight](https://modrinth.com/mod/farmers-delight) | vectorwing | MIT (la licencia va dentro del paquete) |
+| Las cuentas del minijuego de pesca | [Stardew Fishing](https://modrinth.com/mod/stardew-fishing) | bonker | MIT. Los dibujos y los sonidos son propios: no se usa nada de Stardew Valley |
+
 ## Sonidos del mundo
 
 | Qué | Mod | Autor | Uso |
@@ -64,50 +71,3 @@ Los del ambiente se cortaron en tramos para que se enganchen sin mods. Las pisad
 ## Barras de vida
 
 Las barras de cada jefe son las de su propio mod (Mowzie's Mobs, L_Ender's Cataclysm, Aquamirae, Legendary Monsters y Bosses of Mass Destruction), con el mismo uso que figura arriba.
-
-
-## Biomas
-
-| Qué | Mod | Autor | Uso |
-|---|---|---|---|
-| Plantas, troncos, hojas y suelos | [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty) | Forstride, Adubbz | Con permiso |
-| Plantas, troncos, hojas y suelos | [Oh The Biomes We've Gone](https://modrinth.com/mod/oh-the-biomes-weve-gone) | JT122406, AOCAWOL, YaBoiChips, Corgi Taco | Con permiso |
-| Plantas, troncos, hojas y suelos | [Regions Unexplored](https://modrinth.com/mod/regions-unexplored) | UHQ_GAMES | Con permiso |
-
-El reparto de zonas sigue la idea de [TerraBlender](https://modrinth.com/mod/terrablender) (Adubbz, GNU LGPL 3.0).
-
-## Lo que se lleva colgado
-
-El lugar de cada herramienta en el cuerpo sigue la configuración de [YDM's Weapon Master](https://www.curseforge.com/minecraft/mc-mods/ydms-weapon-master) (YourDailyModder). El código y el dibujo del carcaj son propios.
-
-## Mochilas, piedras de viaje y encargos
-
-| Qué | Mod | Autor | Uso |
-|---|---|---|---|
-| Mochilas y sus mejoras | [Sophisticated Backpacks](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks) | P3pp3rF1y, Ridanisaurus | Con permiso |
-| Piedras de viaje, piedra de bolsillo y pergaminos | [Waystones](https://modrinth.com/mod/waystones) | BlayTheNinth | Con permiso |
-| Tablero, papeles y decretos; precios y pedidos | [Bountiful](https://modrinth.com/mod/bountiful) | ejektaflex | GNU GPL 3.0 |
-
-El código es propio.
-
-## Música
-
-Los temas suenan en el server como en cada mod. El código es propio.
-
-| Qué | De dónde | Autor | Uso |
-|---|---|---|---|
-| Ferrous, Frostmaw, Umvuthi, Escultor | Mowzie's Mobs | BobMowzie; música de Rotch Gwylt | Con permiso |
-| Monstruosidad, Guardián de Ender, Ignis, Harbinger, Leviatán, Remanente, Maledictus, Scylla | L_Ender's Cataclysm | L_Ender | Con permiso |
-| Guardián sin nombre, Inmortal | EEEAB's Mobs | EEEAB | LGPL 3.0 |
-| Lich | The Graveyard | finallion | CC0 |
-| Gólem de nube | Legendary Monsters | su autor | MIT |
-| Rey Muerto | Iron's Spells 'n Spellbooks | Iron431 | Con permiso |
-| Cornelia y laberinto de hielo | Aquamirae | Obscuria | Con permiso |
-| Wither y dragón | [Boss Music Mod](https://modrinth.com/mod/AE4o3Hmb) | TheExiledFellow; temas de 84tangelo y solunary | MIT |
-| Raids | IllagerRaidMusic | su autor | MIT |
-| Biomas | Biomes O' Plenty, Oh The Biomes We've Gone | sus autores | Con permiso |
-| Sonidos de interfaz | ExtraSoundsNext | Arbor, stashymane | MIT |
-
-No están copiados acá y cada jugador los baja de su página oficial: [PERFECTION SOUNDTRACK](https://www.curseforge.com/minecraft/texture-packs/perfection-soundtrack) (autores principales: Aaron J Patrick y Distoupia, con su permiso) y [Alternative Rain Sounds](https://modrinth.com/resourcepack/alternative-rain-sounds) (paoleks).
-
-`juntar.py` arma los paquetes grandes con las partes chicas que indica `grupos.txt`.
