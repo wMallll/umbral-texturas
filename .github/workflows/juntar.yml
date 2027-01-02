@@ -1,0 +1,17 @@
+name: juntar
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  juntar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 juntar.py
+      - run: |
+          git config user.name umbral
+          git config user.email umbral@users.noreply.github.com
+          git add *.zip
+          git diff --cached --quiet || (git commit -m "Paquetes juntos" && git push)
