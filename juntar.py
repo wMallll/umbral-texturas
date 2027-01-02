@@ -16,6 +16,10 @@ def junta(datos, descripcion):
                     credito.append(t)
             elif n.endswith('/sounds.json') and n in c:
                 c[n] = json.dumps({**json.loads(c[n]), **json.loads(b)}, separators=(',', ':')).encode()
+            elif '/blockstates/' in n and n in c and b'"variants"' in b and b'"variants"' in c[n]:
+                x, y = json.loads(c[n]), json.loads(b)
+                x['variants'].update(y['variants'])
+                c[n] = json.dumps(x, separators=(',', ':')).encode()
             else:
                 c[n] = b
     m = json.loads(c['pack.mcmeta'])
