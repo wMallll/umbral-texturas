@@ -18,6 +18,8 @@ El inventario, los cofres, los hornos, las mesas y las demás pantallas son de *
 
 La barra de objetos, sus adornos, los corazones, la comida y la barra de nivel son de [PERFECTION](https://www.curseforge.com/minecraft/modpacks/mc-perfection), de Shyoshi, usados con su permiso.
 
+Las misiones y su historia (textos, orden y recompensas) son de Angel Lozano, del mismo modpack, usadas con su permiso.
+
 La letra es [qrafty's Capitalized Font](https://modrinth.com/resourcepack/qraftys-capitalized-font), de qrafty, usada con su permiso.
 
 ## Criaturas
