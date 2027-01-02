@@ -108,6 +108,6 @@ Los temas suenan en el server como en cada mod. El código es propio.
 | Biomas | Biomes O' Plenty, Oh The Biomes We've Gone | sus autores | Con permiso |
 | Sonidos de interfaz | ExtraSoundsNext | Arbor, stashymane | MIT |
 
-No están copiados acá y cada jugador los baja de su página oficial: [PERFECTION SOUNDTRACK](https://www.curseforge.com/minecraft/texture-packs/perfection-soundtrack) (Aaron J Patrick y Distoupia) y [Alternative Rain Sounds](https://modrinth.com/resourcepack/alternative-rain-sounds) (paoleks).
+No están copiados acá y cada jugador los baja de su página oficial: [PERFECTION SOUNDTRACK](https://www.curseforge.com/minecraft/texture-packs/perfection-soundtrack) (autores principales: Aaron J Patrick y Distoupia, con su permiso) y [Alternative Rain Sounds](https://modrinth.com/resourcepack/alternative-rain-sounds) (paoleks).
 
 `juntar.py` arma los paquetes grandes con las partes chicas que indica `grupos.txt`.
