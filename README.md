@@ -59,6 +59,7 @@ Los edificios donde viven los jefes, las texturas de sus bloques y los objetos q
 | Qué | Mod | Autor | Uso |
 |---|---|---|---|
 | Comidas, cultivos, olla, sartén, tabla, parrilla, alacenas y sus sonidos | [Farmer's Delight](https://modrinth.com/mod/farmers-delight) | vectorwing | MIT (la licencia va dentro del paquete) |
+| Reses, gancho, curtidor, asador y cortes de carne | [Butcher's Delight](https://www.curseforge.com/minecraft/mc-mods/butchersdelight) y Butcher's Delight Foods | Onuadan | MIT (la licencia va dentro del paquete) |
 | Las cuentas del minijuego de pesca | [Stardew Fishing](https://modrinth.com/mod/stardew-fishing) | bonker | MIT. Los dibujos y los sonidos son propios: no se usa nada de Stardew Valley |
 
 ## Sonidos del mundo
